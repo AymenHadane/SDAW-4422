@@ -1,32 +1,9 @@
-## 🚀 Requisitos
-- Node.js instalado
+## Información técnica añadida desde rama 4
+Para ello nos valdremos tan solo de un comando usado en la tarea anterior
 
-## ▶️ Pasos para levantar el servidor
+git remote add, Pero en este caso cambiaremos el nombre, en mi caso le he puesto origin2 y luego la url de repositorio, y con el git add y git push añadimos la informacion
 
-1. Instala las dependencias del proyecto:
-   ```bash
-   npm install
-
-2. Arranca el servidor
-   node server.js
-
-3. Abre tu navegador y visita 
-http://localhost:3000 
-### Algunos conflictos encontrados
-
-Dificultad para saber que comandos utilizar en git y en que orden
-
-Problemas al conectar con git y saber realizar bien los commits
-
-Errores con ciertos comandos que no he sabido utilizar bien 
-
-Seguir bien el orden de comandos que se debe utilizar
-
-Dificultades a la hora de realizar el comando revert
-
-Problemas a la hora de crear los pull request y el orden
-
-### Aymen Hadane El Mouadan
+Obviamente para ello tenderemos que haber creado el repositorio remoto 
 
 
 
